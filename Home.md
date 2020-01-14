@@ -6,7 +6,7 @@ I'm not the first person to use Corona SDK to create a serious app. Most Corona 
 
 ## What's in it
 
-The serious app consists of a main menu page, a ZumLink Viewer, and an MQTT Listener.
+The serious app consists of a title page, a ZumLink Viewer, and an MQTT Listener.
 
 ## ZumLink Viewer 
 
