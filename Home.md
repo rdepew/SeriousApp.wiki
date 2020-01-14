@@ -6,7 +6,9 @@ I'm not the first person to use Corona SDK to create a serious app. Most Corona 
 
 ## What's in it
 
-### ZumLink Viewer 
+The serious app consists of a main menu page, a ZumLink Viewer, and an MQTT Listener.
+
+## ZumLink Viewer 
 
 The ZumLink Viewer is intended to be a window into the innards of the [ZumIQ Edge Computer](https://www.freewave.com/products/zumiq-edge-computer/) and [ZumLink Intelligent Edge Radio](https://www.freewave.com/products/zumlink-iq-edge-intelligent-radio/), Industrial IoT offerings from [FreeWave Technologies](https://www.freewave.com/).
 
@@ -19,7 +21,7 @@ Writing the ZumLink Viewer will help me learn the following skills in Corona:
 * string manipulation
 * network communications, using TCP/IP and HTTP
 
-### Yet another MQTT Listener
+## Yet another MQTT Listener
 
 **Message Queuing Telemetry Transport (MQTT)** is the _lingua franca_ of the Internet of Things. It's the protocol that edge devices use to send data to the cloud, and that human-machine interface (HMI) devices use to get data from the cloud in real-time.
 
