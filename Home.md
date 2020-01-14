@@ -2,7 +2,9 @@ Welcome to the SeriousApp wiki!
 
 ## Introduction
 
-I'm not the first person to use Corona SDK to create a serious app. Most Corona SDK users call this kind of app a "business app". I used to write computer games, in a niche in the computer-game market called "serious games": accident reconstructions, real estate walkthroughs, and so on - like this [ski resort](http://raydepew.com/HTI_Gallery.html). That's why I call this a "serious app" instead of a "business app". 
+I'm not the first person to use Corona SDK to create a serious app. In fact, I'm using Corona Labs' own [business app sample](https://github.com/coronalabs-samples/business-app-sample) as a resource for this project.
+
+Most Corona SDK users call this kind of app a "business app". I used to write computer games, in a niche in the computer-game market called "serious games": accident reconstructions, real estate walkthroughs, and so on - like this [ski resort](http://raydepew.com/HTI_Gallery.html). That's why I call this a "serious app" instead of a "business app". 
 
 ## What's in it
 
