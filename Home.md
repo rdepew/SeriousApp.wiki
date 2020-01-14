@@ -1,0 +1,41 @@
+Welcome to the SeriousApp wiki!
+
+## Introduction
+
+I'm not the first person to use Corona SDK to create a serious app. Most Corona SDK users call this kind of app a "business app". I used to write computer games, in a niche in the computer-game market called "serious games": accidnet reconstructions, real estate walkthroughs, and so on. Therefore, I call this a "serious app" instead of a "business app". 
+
+## What's in it
+
+### ZumLink Viewer 
+
+The ZumLink Viewer is intended to be a window into the innards of the [ZumIQ Edge Computer](https://www.freewave.com/products/zumiq-edge-computer/) and [ZumLink Intelligent Edge Radio](https://www.freewave.com/products/zumlink-iq-edge-intelligent-radio/), Industrial IoT offerings from [FreeWave Technologies](https://www.freewave.com/).
+
+Writing the ZumLink Viewer will help me learn the following skills in Corona:
+
+* writing a Composer-based Corona app
+* writing and using a Lua module
+* handling user input through text fields
+* displaying and modifying text fields
+* string manipulation
+* network communications, using TCP/IP and HTTP
+
+### Yet another MQTT Listener
+
+**Message Queuing Telemetry Transport (MQTT)** is the _lingua franca_ of the Internet of Things. It's the protocol that edge devices use to send data to the cloud, and that human-machine interface (HMI) devices use to get data from the cloud in real-time.
+
+Writing an MQTT listener is not difficult, and it's a good way to acquire the following skills, whether in Corona or in another environment:
+
+* using the MQTT protocol
+* using the Sparkplug B version / dialect / add-on of the MQTT protocol
+* managing datatype conversions
+* encoding, decoding, and displaying images
+* creating and using a scrolling interface
+
+## The title page
+
+
+I wimped out on the first version of the title page. It contains two text labels with the "tap" event activated. Although learning the GUI parts of Corona isn't my objective here, I'm sure I will end up learning these skills:
+
+* creating button widgets
+* complex event handling
+* navigation objects - menu bars, pancake menus, and so on
