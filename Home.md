@@ -35,6 +35,10 @@ Writing an MQTT listener is not difficult, and it's a good way to acquire the fo
 * encoding, decoding, and displaying images
 * creating and using a scrolling interface
 
+I imagine that an MQTT module already exists for Corona, but I'm not sure about Sparkplug B. Sparkplug B was developed by [Cirrus Link](https://www.cirrus-link.com/mqtt-sparkplug-tahu/), but the most widely used Sparkplug B driver is part of the [Eclipse Tahu](https://github.com/eclipse/tahu) project. I may have to rewrite the driver in Lua. We'll see.
+
+Sparkplug B depends on Google protobufs. I think that MQTT does as well. I will have to do some research and see if a protobuf module exists for Corona.
+
 ## The title page
 
 
