@@ -21,6 +21,7 @@ Writing the ZumLink Viewer will help me learn the following skills in Corona:
 * handling user input through text fields
 * displaying and modifying text fields
 * string manipulation
+* JSON data manipulation
 * network communications, using TCP/IP and HTTP
 
 ## Yet another MQTT Listener
